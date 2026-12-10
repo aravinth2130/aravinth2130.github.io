@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Aravinth S Java Developer Favicon">
+  <defs>
+    <linearGradient id="oceanCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="steamGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#cffafe" stop-opacity="0.75"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded Ocean Blue & Cyan Badge -->
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#oceanCyan)"/>
+  <rect x="3" y="3" width="58" height="58" rx="14" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.5"/>
+
+  <!-- Left Code Bracket "<" -->
+  <path d="M15 26 L9 32 L15 38" fill="none" stroke="#cffafe" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Right Code Bracket ">" -->
+  <path d="M49 26 L55 32 L49 38" fill="none" stroke="#cffafe" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Java Steam Wisps -->
+  <path d="M26.5 22 C24.5 18.5, 29.5 16.5, 27.5 12.5" fill="none" stroke="url(#steamGrad)" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M33.5 22 C31.5 18.5, 36.5 16.5, 34.5 12.5" fill="none" stroke="url(#steamGrad)" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Sleek Coffee Cup Body -->
+  <path d="M21 26 H39 V36 C39 41.2 35 45 30 45 C25 45 21 41.2 21 36 Z" fill="#ffffff"/>
+
+  <!-- Cup Handle -->
+  <path d="M39 28.5 H41.2 C43.2 28.5 44.4 29.9 44.4 32.1 C44.4 34.3 43.2 35.8 41.2 35.8 H39" fill="none" stroke="#ffffff" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Saucer -->
+  <path d="M19 49.5 C24 51.5, 36 51.5, 41 49.5" fill="none" stroke="#cffafe" stroke-width="3" stroke-linecap="round"/>
+</svg>
