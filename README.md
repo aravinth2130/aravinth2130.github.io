@@ -14,7 +14,6 @@ Personal developer portfolio showcasing my experience, backend architectures, RE
 ## ✨ Key Features
 
 - **Modern Floating Glass UI:** Clean Ocean Blue & Cyan theme with glassmorphism cards and smooth scroll-reveal animations.
-- **Interactive Command Palette (`Ctrl + K`):** Quick keyboard-accessible action menu to jump between sections, download the resume, copy email, or open social profiles.
 - **Experience & Project Architecture:** Detailed breakdown of internship experience at *Retech Solutions* and full-stack projects (*Skillhire*, *Tracechain*).
 - **Verified Certifications Viewer:** Interactive modal preview and credential verification links for industry certifications.
 - **Direct Contact Integration:** Instant message compose options and one-click resume download (`Aravinth_S_Resume.pdf`).
