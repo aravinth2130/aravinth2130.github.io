@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#2563eb">
+    <title>Aravinth S | Java Developer</title>
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Animated 3D Colorful Background Blobs -->
+    <div class="bg-canvas" aria-hidden="true">
+        <div class="bg-blob blob-1"></div>
+        <div class="bg-blob blob-2"></div>
+        <div class="bg-blob blob-3"></div>
+        <div class="bg-grid-pattern"></div>
+    </div>
+
+    <!-- Top Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="brand">ARAVINTH<span>.dev</span></a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#credentials">Certificates</a></li>
+                <li><a href="#contact" class="nav-cta">Contact</a></li>
+            </ul>
+            <div class="nav-controls">
+                <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Animated Hero Section -->
+    <header id="about" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <div class="availability-pill anim-up" style="--delay: 0.1s;">
+                    <span class="status-dot"></span> Open to Java Developer & Backend Roles
+                </div>
+
+                <h1 class="anim-up" style="--delay: 0.25s;">
+                    Hi, I'm <span class="highlight-text">Aravinth S</span>
+                </h1>
+
+                <p class="role-title anim-up" style="--delay: 0.4s;">
+                    <span id="heroTyping">Java Developer</span><span class="typing-cursor">|</span>
+                </p>
+
+                <p class="summary-text anim-up" style="--delay: 0.55s;">
+                    Result-driven and detail-oriented Java Developer with hands-on industry internship experience in building scalable Spring Boot REST APIs, relational database schemas in MySQL, and full-stack web integrations.
+                </p>
+
+                <div class="hero-actions anim-up" style="--delay: 0.7s;">
+                    <a href="Aravinth_S_Resume.pdf" download="Aravinth_S_Resume.pdf" class="btn btn-primary pulse-btn">
+                        <i class="fas fa-download"></i> Download Resume
+                    </a>
+                    <a href="#projects" class="btn btn-secondary">
+                        <i class="fas fa-code"></i> Projects
+                    </a>
+                    <a href="https://www.linkedin.com/in/aravinth-s-710892375/" target="_blank" class="btn btn-secondary">
+                        <i class="fab fa-linkedin"></i> LinkedIn
+                    </a>
+                </div>
+            </div>
+
+            <!-- 3D Floating Profile Card + Orbiting Tech Badges -->
+            <div class="tilt-wrapper anim-zoom" style="--delay: 0.4s;">
+                <div class="float-badge badge-java"><i class="fab fa-java"></i> Java</div>
+                <div class="float-badge badge-spring"><i class="fas fa-leaf"></i> Spring Boot</div>
+                <div class="float-badge badge-sql"><i class="fas fa-database"></i> MySQL</div>
+
+                <aside class="profile-card tilt-card glass-card floating-card">
+                    <div class="photo-wrapper">
+                        <div class="photo-ring"></div>
+                        <img src="images/profile.jpg" alt="Aravinth S" class="profile-photo"
+                             onerror="this.src='https://ui-avatars.com/api/?name=Aravinth+S&background=2563eb&color=fff&size=256&bold=true'">
+                        <span class="photo-badge"><i class="fab fa-java"></i></span>
+                    </div>
+                    <div class="profile-card-info">
+                        <h3>Aravinth S</h3>
+                        <p class="card-sub">Java Developer Intern @ Retech Solutions</p>
+                    </div>
+                    <ul class="meta-list">
+                        <li>
+                            <span class="meta-key"><i class="fas fa-location-dot"></i> Location</span>
+                            <span class="meta-val">Chengalpet, TN</span>
+                        </li>
+                        <li>
+                            <span class="meta-key"><i class="fas fa-graduation-cap"></i> Degree</span>
+                            <span class="meta-val">B.E. CSE (2025)</span>
+                        </li>
+                        <li>
+                            <span class="meta-key"><i class="fas fa-layer-group"></i> Stack</span>
+                            <span class="meta-val">Java, Spring Boot, MySQL</span>
+                        </li>
+                    </ul>
+                    <div class="profile-tech-row" aria-label="Core Technologies">
+                        <span title="Java"><i class="fab fa-java"></i></span>
+                        <span title="Spring Boot"><i class="fas fa-leaf"></i></span>
+                        <span title="MySQL"><i class="fas fa-database"></i></span>
+                        <span title="JavaScript"><i class="fab fa-js"></i></span>
+                        <span title="Git"><i class="fab fa-git-alt"></i></span>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </header>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section tinted-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-kicker">CAREER</span>
+                <h2>Professional Experience</h2>
+            </div>
+
+            <div class="experience-card tilt-card glass-card">
+                <div class="exp-top">
+                    <div>
+                        <h3>Java Developer Intern</h3>
+                        <p class="company-name">RETECH SOLUTIONS PVT LTD &mdash; Chennai, India</p>
+                    </div>
+                    <span class="period-badge">06/2026 &ndash; Present</span>
+                </div>
+                <ul class="impact-list">
+                    <li>Designed and developed modular RESTful APIs using <strong>Java</strong> and <strong>Spring Boot</strong> to support core business workflows.</li>
+                    <li>Implemented relational persistence layers using <strong>Spring Data JPA</strong>, <strong>Hibernate</strong>, and <strong>MySQL</strong> for optimized CRUD operations.</li>
+                    <li>Integrated backend endpoints with <strong>JavaScript</strong> frontend interfaces and validated request/response payloads using <strong>Postman</strong>.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-kicker">ENGINEERING WORK</span>
+                <h2>Featured Projects</h2>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <article class="project-card tilt-card glass-card">
+                    <div class="project-top">
+                        <span class="project-year">06/2026 &ndash; Present</span>
+                        <h3>Skillhire</h3>
+                        <p class="project-subtitle">Micro Freelancer Matching Engine</p>
+                    </div>
+                    <p class="project-desc">
+                        Engineered a Java Spring Boot platform that connects freelancers with micro-projects through structured skill, experience, and requirement matching logic.
+                    </p>
+                    <ul class="project-highlights">
+                        <li>Built RESTful APIs for user profiles, project listings, and automated matching queries.</li>
+                        <li>Modeled relational tables in MySQL with JPA/Hibernate entity mappings.</li>
+                    </ul>
+                    <div class="project-footer">
+                        <div class="tech-pills">
+                            <span>Java</span>
+                            <span>Spring Boot</span>
+                            <span>JPA / Hibernate</span>
+                            <span>MySQL</span>
+                            <span>REST API</span>
+                        </div>
+                        <button class="text-link view-details" data-project="skillhire">Architecture Details &rarr;</button>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card tilt-card glass-card">
+                    <div class="project-top">
+                        <span class="project-year">03/2025 &ndash; 05/2025</span>
+                        <h3>Tracechain</h3>
+                        <p class="project-subtitle">Transparent Supply Chain Management (Smart QR)</p>
+                    </div>
+                    <p class="project-desc">
+                        Developed an end-to-end supply chain tracking system integrating Smart QR verification to ensure authenticity and visibility across distribution stages.
+                    </p>
+                    <ul class="project-highlights">
+                        <li>Implemented checkpoint logging APIs and QR-based product verification workflows.</li>
+                        <li>Designed normalized MySQL schemas for real-time batch and transit traceability.</li>
+                    </ul>
+                    <div class="project-footer">
+                        <div class="tech-pills">
+                            <span>Java</span>
+                            <span>Spring Boot</span>
+                            <span>Smart QR</span>
+                            <span>MySQL</span>
+                            <span>Hibernate</span>
+                        </div>
+                        <button class="text-link view-details" data-project="tracechain">Architecture Details &rarr;</button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section tinted-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-kicker">COMPETENCIES</span>
+                <h2>Technical Stack</h2>
+            </div>
+
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">All Skills</button>
+                <button class="filter-btn" data-filter="backend">Java & Backend</button>
+                <button class="filter-btn" data-filter="frontend">Frontend & Web</button>
+                <button class="filter-btn" data-filter="database">Databases</button>
+                <button class="filter-btn" data-filter="tools">Tools & DevOps</button>
+            </div>
+
+            <div class="skills-wrapper">
+                <div class="skill-group tilt-card glass-card" data-category="backend">
+                    <h4><i class="fab fa-java"></i> Backend & Core Java</h4>
+                    <div class="skill-items">
+                        <span>Core Java</span>
+                        <span>OOP Principles</span>
+                        <span>Collections Framework</span>
+                        <span>Exception Handling</span>
+                        <span>Multithreading</span>
+                        <span>Spring Boot</span>
+                        <span>Spring MVC</span>
+                        <span>JPA / Hibernate</span>
+                        <span>JDBC</span>
+                    </div>
+                </div>
+
+                <div class="skill-group tilt-card glass-card" data-category="frontend">
+                    <h4><i class="fas fa-laptop-code"></i> Frontend & Web</h4>
+                    <div class="skill-items">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript (ES6)</span>
+                        <span>Bootstrap</span>
+                        <span>DOM Manipulation</span>
+                        <span>Fetch API</span>
+                        <span>Responsive Design</span>
+                    </div>
+                </div>
+
+                <div class="skill-group tilt-card glass-card" data-category="database">
+                    <h4><i class="fas fa-database"></i> Database & SQL</h4>
+                    <div class="skill-items">
+                        <span>MySQL</span>
+                        <span>CRUD Operations</span>
+                        <span>Complex Joins</span>
+                        <span>SQL Queries</span>
+                        <span>Database Design</span>
+                        <span>Database Management</span>
+                    </div>
+                </div>
+
+                <div class="skill-group tilt-card glass-card" data-category="tools">
+                    <h4><i class="fas fa-tools"></i> Developer Tools</h4>
+                    <div class="skill-items">
+                        <span>Git & GitHub</span>
+                        <span>IntelliJ IDEA</span>
+                        <span>VS Code</span>
+                        <span>Postman</span>
+                        <span>Maven</span>
+                        <span>Debugging</span>
+                        <span>Version Control</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Verified Certifications -->
+    <section id="credentials" class="section">
+        <div class="container two-col-grid">
+            <div>
+                <div class="section-header">
+                    <span class="section-kicker">ACADEMICS</span>
+                    <h2>Education</h2>
+                </div>
+                <div class="edu-box tilt-card glass-card">
+                    <span class="period-badge">2021 &ndash; 2025</span>
+                    <h3>B.E. Computer Science and Engineering</h3>
+                    <p>Karpaga Vinayaga College of Engineering and Technology</p>
+                    <small>Chengalpet, Tamil Nadu</small>
+                </div>
+            </div>
+
+            <div>
+                <div class="section-header">
+                    <span class="section-kicker">VERIFIED CREDENTIALS</span>
+                    <h2>Certifications</h2>
+                </div>
+                <ul class="cert-list">
+                    <li class="cert-card-item glass-card">
+                        <div class="cert-info">
+                            <div class="cert-title-row">
+                                <strong>Java FullStack Development</strong>
+                            </div>
+                            <small>Accord Info Matrix</small>
+                        </div>
+                        <div class="cert-actions">
+                            <button class="btn-cert-view"
+                                data-title="Java FullStack Development"
+                                data-issuer="Accord Info Matrix"
+                                data-cred-id="AIM-JFS-2025-01"
+                                data-verify-url="https://accordinfomatrix.com/"
+                                data-file="certificates/java-fullstack.jpg">
+                                <i class="fas fa-eye"></i> View
+                            </button>
+                            <a href="https://accordinfomatrix.com/" target="_blank" class="btn-cert-verify">
+                                <i class="fas fa-arrow-up-right-from-square"></i> Verify
+                            </a>
+                        </div>
+                    </li>
+
+                    <li class="cert-card-item glass-card">
+                        <div class="cert-info">
+                            <div class="cert-title-row">
+                                <strong>Full Stack Development</strong>
+                            </div>
+                            <small>VEI Technology</small>
+                        </div>
+                        <div class="cert-actions">
+                            <button class="btn-cert-view"
+                                data-title="Full Stack Development"
+                                data-issuer="VEI Technology"
+                                data-cred-id="VEI-FSD-2025-02"
+                                data-verify-url="https://veitechnologies.in/"
+                                data-file="certificates/fullstack-vei.jpg">
+                                <i class="fas fa-eye"></i> View
+                            </button>
+                            <a href="https://veitechnologies.in/" target="_blank" class="btn-cert-verify">
+                                <i class="fas fa-arrow-up-right-from-square"></i> Verify
+                            </a>
+                        </div>
+                    </li>
+
+                    <li class="cert-card-item glass-card">
+                        <div class="cert-info">
+                            <div class="cert-title-row">
+                                <strong>Java Training</strong>
+                            </div>
+                            <small>Inlustro Training Institute</small>
+                        </div>
+                        <div class="cert-actions">
+                            <button class="btn-cert-view"
+                                data-title="Java Training"
+                                data-issuer="Inlustro Training Institute"
+                                data-cred-id="INL-JAVA-2025-03"
+                                data-verify-url="https://inlustro.co/"
+                                data-file="certificates/java-inlustro.jpg">
+                                <i class="fas fa-eye"></i> View
+                            </button>
+                            <a href="https://inlustro.co/" target="_blank" class="btn-cert-verify">
+                                <i class="fas fa-arrow-up-right-from-square"></i> Verify
+                            </a>
+                        </div>
+                    </li>
+
+                    <li class="cert-card-item glass-card">
+                        <div class="cert-info">
+                            <div class="cert-title-row">
+                                <strong>Naalayathiran</strong>
+                            </div>
+                            <small>IBM SkillsBuild &mdash; IBM</small>
+                        </div>
+                        <div class="cert-actions">
+                            <button class="btn-cert-view"
+                                data-title="Naalayathiran"
+                                data-issuer="IBM SkillsBuild – IBM"
+                                data-cred-id="IBM-SB-2025-04"
+                                data-verify-url="https://skillsbuild.org/"
+                                data-file="certificates/ibm-naalayathiran.jpg">
+                                <i class="fas fa-eye"></i> View
+                            </button>
+                            <a href="https://skillsbuild.org/" target="_blank" class="btn-cert-verify">
+                                <i class="fas fa-arrow-up-right-from-square"></i> Verify
+                            </a>
+                        </div>
+                    </li>
+
+                    <li class="cert-card-item glass-card">
+                        <div class="cert-info">
+                            <div class="cert-title-row">
+                                <strong>Network Essentials</strong>
+                            </div>
+                            <small>CISCO</small>
+                        </div>
+                        <div class="cert-actions">
+                            <button class="btn-cert-view"
+                                data-title="Network Essentials"
+                                data-issuer="CISCO"
+                                data-cred-id="CISCO-NE-2025-05"
+                                data-verify-url="https://www.netacad.com/"
+                                data-file="certificates/cisco-network.jpg">
+                                <i class="fas fa-eye"></i> View
+                            </button>
+                            <a href="https://www.netacad.com/" target="_blank" class="btn-cert-verify">
+                                <i class="fas fa-arrow-up-right-from-square"></i> Verify
+                            </a>
+                        </div>
+                    </li>
+
+                    <li class="cert-card-item glass-card">
+                        <div class="cert-info">
+                            <div class="cert-title-row">
+                                <strong>DevOps</strong>
+                            </div>
+                            <small>Infosys Springboard</small>
+                        </div>
+                        <div class="cert-actions">
+                            <button class="btn-cert-view"
+                                data-title="DevOps"
+                                data-issuer="Infosys Springboard"
+                                data-cred-id="INFY-DO-2025-06"
+                                data-verify-url="https://infyspringboard.onwingspan.com/"
+                                data-file="certificates/infosys-devops.jpg">
+                                <i class="fas fa-eye"></i> View
+                            </button>
+                            <a href="https://infyspringboard.onwingspan.com/" target="_blank" class="btn-cert-verify">
+                                <i class="fas fa-arrow-up-right-from-square"></i> Verify
+                            </a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section tinted-section">
+        <div class="container contact-grid">
+            <div>
+                <div class="section-header">
+                    <span class="section-kicker">CONNECT</span>
+                    <h2>Get In Touch</h2>
+                </div>
+                <p class="contact-lead">
+                    Available for full-time Java Developer / Software Engineer roles. Download my resume or reach out directly.
+                </p>
+
+                <div class="direct-contacts">
+                    <div class="contact-row glass-card">
+                        <i class="fas fa-file-pdf"></i>
+                        <div>
+                            <small>Curriculum Vitae</small>
+                            <a href="Aravinth_S_Resume.pdf" download="Aravinth_S_Resume.pdf">Download Aravinth_S_Resume.pdf</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-row glass-card">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <small>Email</small>
+                            <a href="mailto:aravinths2106@gmail.com">aravinths2106@gmail.com</a>
+                        </div>
+                        <button class="copy-icon" id="copyEmail" title="Copy Email">
+                            <i class="fas fa-copy"></i>
+                        </button>
+                    </div>
+
+                    <div class="contact-row glass-card">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <small>Phone</small>
+                            <a href="tel:+918825780694">+91 8825780694</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-row glass-card">
+                        <i class="fab fa-linkedin"></i>
+                        <div>
+                            <small>LinkedIn</small>
+                            <a href="https://www.linkedin.com/in/aravinth-s-710892375/" target="_blank">linkedin.com/in/aravinth-s-710892375</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <form class="contact-form glass-card" id="contactForm">
+                <h3>Send a Direct Message</h3>
+                <div class="form-group">
+                    <label for="senderName">Your Name / Organization</label>
+                    <input type="text" id="senderName" name="name" required placeholder="e.g., HR Manager - TechCorp">
+                </div>
+                <div class="form-group">
+                    <label for="senderEmail">Email Address</label>
+                    <input type="email" id="senderEmail" name="email" required placeholder="name@company.com">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4" required placeholder="Regarding Java Developer opportunity..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary full-width">
+                    <i class="fas fa-paper-plane"></i> Compose Email
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-flex">
+            <p>&copy; 2026 Aravinth S. All rights reserved.</p>
+            <p class="mono-label">Java &bull; Spring Boot &bull; MySQL</p>
+        </div>
+    </footer>
+
+    <!-- Project Architecture Modal -->
+    <div class="modal-backdrop" id="projectModal">
+        <div class="modal-box">
+            <button class="modal-close" id="closeModal">&times;</button>
+            <span class="section-kicker" id="modalTag">PROJECT OVERVIEW</span>
+            <h3 id="modalTitle">Project Title</h3>
+            <p id="modalDesc"></p>
+            <h4>Key Technical Implementation:</h4>
+            <ul id="modalPoints"></ul>
+        </div>
+    </div>
+
+    <!-- Certificate Viewer + Source & Verify Modal -->
+    <div class="modal-backdrop" id="certModal">
+        <div class="modal-box cert-modal-box">
+            <button class="modal-close" id="closeCertModal">&times;</button>
+            <div class="cert-modal-header">
+                <span class="verified-pill-large"><i class="fas fa-circle-check"></i> VERIFIED CREDENTIAL</span>
+                <h3 id="certTitle">Certificate Title</h3>
+                <p class="cert-source-text">
+                    Issued by: <strong id="certIssuer">Issuer Name</strong> &bull; ID: <code id="certModalId">N/A</code>
+                </p>
+            </div>
+
+            <div class="cert-preview-area" id="certPreviewArea"></div>
+
+            <div class="cert-modal-footer">
+                <a id="certOpenNewTab" href="#" target="_blank" class="btn btn-secondary">
+                    <i class="fas fa-image"></i> Full Image
+                </a>
+                <a id="certModalVerifyBtn" href="#" target="_blank" class="btn btn-primary">
+                    <i class="fas fa-shield-check"></i> Verify Source Link
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
